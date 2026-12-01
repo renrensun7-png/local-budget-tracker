@@ -4,6 +4,12 @@
 
 A local-first personal budget tracker: a single file, zero dependencies, works offline. All data stays in your own browser.
 
+**👉 在线试用：https://renrensun7-png.github.io/local-budget-tracker/** — 打开就能记，不用下载、不用注册，数据只存在你自己浏览器里。
+
+![License](https://img.shields.io/badge/license-MIT-green)
+![No dependencies](https://img.shields.io/badge/dependencies-zero-blue)
+![Privacy](https://img.shields.io/badge/privacy-100%25%20local-brightgreen)
+
 ## 功能
 
 - 记一笔：收入 / 支出，金额、分类、日期、备注
@@ -17,13 +23,15 @@ A local-first personal budget tracker: a single file, zero dependencies, works o
 
 ## 使用方法
 
-1. 直接用浏览器打开 `index.html`，即可开始记账。
+1. 在线用：直接打开 https://renrensun7-png.github.io/local-budget-tracker/ ；本地用：直接用浏览器打开 `index.html`，即可开始记账。
 2. 选“支出”或“收入”，填金额、分类、日期和备注，点“保存这笔”。
 3. 点记录旁的“编辑”可修改，点“删除”可移除（会先确认）。
 4. 用“上月 / 下月”切换月份，查看不同月份的汇总和明细。
 5. 点“导出全部数据为 CSV”下载全部记录。
 
-## 发布到 GitHub Pages
+## 自己部署到 GitHub Pages（可选）
+
+在线版已经部署好了（见上方链接）。想自己搭一份，再按下面来：
 
 1. 在 GitHub 上新建一个公开仓库（例如 `local-budget-tracker`）。
 2. 把 `index.html`、`README.md`、`LICENSE` 上传到仓库根目录。
